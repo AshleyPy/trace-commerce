@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        os: [ubuntu-24.04, windows-latest]
 
     env:
       TRACE_INTEGRATION: "0"
@@ -29,14 +29,17 @@ jobs:
     steps:
 
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configure Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.11.9"
+          python-version: "3.11"
           cache: pip
           cache-dependency-path: requirements-delivery.txt
+
+      - name: Record Python version
+        run: python --version
 
       - name: Install dependencies
         run: |
@@ -55,7 +58,8 @@ jobs:
 
       - name: Upload verification results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: test-results-${{ matrix.os }}
           path: test-results.xml
+          if-no-files-found: ignore
