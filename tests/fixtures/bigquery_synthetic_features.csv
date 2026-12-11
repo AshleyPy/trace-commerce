@@ -1,0 +1,8 @@
+order_id,customer_id,customer_state,purchase_hour,purchase_weekday,purchase_month,promised_days,prior_orders,days_since_prior_order
+O001,C001,SP,10,1,1,9,0,
+O002,C001,SP,12,5,1,10,1,4.083333333333333
+O003,C001,SP,12,5,1,12,1,4.083333333333333
+O004,C001,SP,8,4,2,9,3,26.833333333333332
+O005,C002,RJ,14,0,1,13,0,
+O006,C002,RJ,20,3,1,15,1,3.25
+O007,C003,BA,9,4,2,14,0,
