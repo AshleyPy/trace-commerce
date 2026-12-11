@@ -1,0 +1,57 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw and generated data
+data/raw/
+data/processed/
+data/external/
+*.sqlite
+*.sqlite3
+
+# Model artefacts
+artifacts/*.joblib
+artifacts/*.pkl
+
+# Individual predictions
+reports/*predictions*.csv
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.zip
+
+# Credentials
+.env
+.env.*
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Test coverage
+.coverage
+htmlcov/

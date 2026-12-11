@@ -1,0 +1,16 @@
+.git
+.venv
+__pycache__
+**/__pycache__
+.pytest_cache
+data/
+reports/
+notebooks/
+mlruns/
+mlartifacts/
+mlflow.db*
+*.zip
+*.log
+.env
+artifacts/*
+!artifacts/olist_delivery_model.joblib
